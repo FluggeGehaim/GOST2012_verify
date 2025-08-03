@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+asn1crypto
+typer[all]
+python-multipart
+gostcrypto
